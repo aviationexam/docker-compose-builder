@@ -298,7 +298,7 @@
       "dockercomposebuilder": {
         "type": "Project",
         "dependencies": {
-          "YamlDotNet": "[18.1.1, )"
+          "YamlDotNet": "[18.1.2, )"
         }
       },
       "Microsoft.ApplicationInsights": {
@@ -435,9 +435,9 @@
       },
       "YamlDotNet": {
         "type": "CentralTransitive",
-        "requested": "[18.1.1, )",
-        "resolved": "18.1.1",
-        "contentHash": "K/mJp2XLo+4WXQqCIQmY1wBg5rUOq/sNcVUqF5jukMswYKVVzOPMVMDTBfTCOvyLIk9CXSVemJBaIMu2aDHQIg=="
+        "requested": "[18.1.2, )",
+        "resolved": "18.1.2",
+        "contentHash": "tICOyA2dfHxfaz1zYUQuos988sMUk/EMjmZ+BR97Y0I6vdjwSdAsIiZM5ev8abxYc+8Sbej1mYCYT2J3sjJ98w=="
       }
     },
     "net11.0": {
@@ -646,7 +646,7 @@
       "dockercomposebuilder": {
         "type": "Project",
         "dependencies": {
-          "YamlDotNet": "[18.1.1, )"
+          "YamlDotNet": "[18.1.2, )"
         }
       },
       "Microsoft.ApplicationInsights": {
@@ -783,9 +783,9 @@
       },
       "YamlDotNet": {
         "type": "CentralTransitive",
-        "requested": "[18.1.1, )",
-        "resolved": "18.1.1",
-        "contentHash": "K/mJp2XLo+4WXQqCIQmY1wBg5rUOq/sNcVUqF5jukMswYKVVzOPMVMDTBfTCOvyLIk9CXSVemJBaIMu2aDHQIg=="
+        "requested": "[18.1.2, )",
+        "resolved": "18.1.2",
+        "contentHash": "tICOyA2dfHxfaz1zYUQuos988sMUk/EMjmZ+BR97Y0I6vdjwSdAsIiZM5ev8abxYc+8Sbej1mYCYT2J3sjJ98w=="
       }
     },
     "net8.0": {
@@ -1135,7 +1135,7 @@
       "dockercomposebuilder": {
         "type": "Project",
         "dependencies": {
-          "YamlDotNet": "[18.1.1, )"
+          "YamlDotNet": "[18.1.2, )"
         }
       },
       "Microsoft.ApplicationInsights": {
@@ -1271,9 +1271,9 @@
       },
       "YamlDotNet": {
         "type": "CentralTransitive",
-        "requested": "[18.1.1, )",
-        "resolved": "18.1.1",
-        "contentHash": "K/mJp2XLo+4WXQqCIQmY1wBg5rUOq/sNcVUqF5jukMswYKVVzOPMVMDTBfTCOvyLIk9CXSVemJBaIMu2aDHQIg=="
+        "requested": "[18.1.2, )",
+        "resolved": "18.1.2",
+        "contentHash": "tICOyA2dfHxfaz1zYUQuos988sMUk/EMjmZ+BR97Y0I6vdjwSdAsIiZM5ev8abxYc+8Sbej1mYCYT2J3sjJ98w=="
       }
     },
     "net9.0": {
@@ -1623,7 +1623,7 @@
       "dockercomposebuilder": {
         "type": "Project",
         "dependencies": {
-          "YamlDotNet": "[18.1.1, )"
+          "YamlDotNet": "[18.1.2, )"
         }
       },
       "Microsoft.ApplicationInsights": {
@@ -1759,9 +1759,9 @@
       },
       "YamlDotNet": {
         "type": "CentralTransitive",
-        "requested": "[18.1.1, )",
-        "resolved": "18.1.1",
-        "contentHash": "K/mJp2XLo+4WXQqCIQmY1wBg5rUOq/sNcVUqF5jukMswYKVVzOPMVMDTBfTCOvyLIk9CXSVemJBaIMu2aDHQIg=="
+        "requested": "[18.1.2, )",
+        "resolved": "18.1.2",
+        "contentHash": "tICOyA2dfHxfaz1zYUQuos988sMUk/EMjmZ+BR97Y0I6vdjwSdAsIiZM5ev8abxYc+8Sbej1mYCYT2J3sjJ98w=="
       }
     }
   }
